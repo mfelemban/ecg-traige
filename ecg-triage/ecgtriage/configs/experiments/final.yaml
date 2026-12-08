@@ -1,0 +1,6 @@
+# Final model: four sources, renderer diversity at render time (random styles, GenECG A+B) and train time.
+experiment:
+  sources: [genecg, ptbxl, code15, cinc2020]
+  variants: {genecg: [A, B], ptbxl: [R], code15: [R], cinc2020: [R]}
+  val_variants: {genecg: [A, B], ptbxl: [R], code15: [R], cinc2020: [R]}
+  renderer_augmentation: true

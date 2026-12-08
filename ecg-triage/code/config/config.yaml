@@ -1,0 +1,93 @@
+# Configuration for the revision experiments. Paths are relative to base_dir
+# (base_dir itself is relative to this file). Edit the paths to point at your data.
+base_dir: ../..            # = the Revision_R1 folder
+
+paths:
+  manifest: data/manifest.csv            # all images: train/val/test/dev (see common.py)
+  labels: data/labels.csv                # image_id x 52 codes, 1/0/empty
+  results: results                       # outputs (JSON, CSV, LaTeX snippets)
+  predictions_dir: data/predictions      # <model>.csv logits per image (all splits)
+  # E04 (optional): output of the FULL pipeline (rules + fusion) per test image:
+  #   image_id, predicted_tier, and optionally one column per code with fused scores
+  pipeline_output: data/pipeline_output.csv
+  # E08: Layer-2 measurements and PTB-XL+ reference features
+  layer2_measurements: data/layer2_measurements.csv
+  ptbxl_plus_features: data/ptbxl_plus/features/unig_features.csv
+  # E07 / E09 / E11: PTB-XL
+  ptbxl_dir: data/ptb-xl                 # contains ptbxl_database.csv and records100/ records500/
+  reconstructed_signals_dir: data/reconstructed   # <image_id>.npy, shape (12, T) or (T, 12)
+  genecg_dir: data/genecg
+  # E14: rule scores (Layer 3 output) per image, same layout as predictions
+  rule_scores: data/rule_scores.csv
+
+# Name of the final model's prediction file (data/predictions/<name>.csv)
+final_model: convnext_4src_aug
+zero_shot_model: convnext_random_head
+
+# The 52 SCP-ECG codes predicted by the model, in output order.
+# TBD: replace with the exact list used by the final model.
+codes: [NORM, IMI, ASMI, ILMI, AMI, ALMI, LMI, IPLMI, IPMI, PMI, INJAS, INJAL, INJIN, INJLA, INJIL,
+        ISCAL, ISCIN, ISCIL, ISCAS, ISCLA, ISCAN, ISC_, NST_, STD_, STE_, NDT, LNGQT,
+        LVH, RVH, LAO/LAE, RAO/RAE, SEHYP, LVOLT, HVOLT,
+        1AVB, 2AVB, 3AVB, CLBBB, CRBBB, IRBBB, ILBBB, LAFB, LPFB, IVCD, WPW, BIFASC,
+        AFIB, AFLT, STACH, SBRAD, PACE, PVC]
+
+thresholds:
+  safety: 0.30
+  report: 0.60
+
+bootstrap:
+  n: 1000
+  seed: 2026
+
+# Test sets: name -> description and stage (internal / external)
+test_sets:
+  genecg_test:       {label: "GenECG (internal)",            stage: internal}
+  code15_test:       {label: "CODE-15% (internal)",          stage: internal}
+  ptbxl_f10_eik:     {label: "PTB-XL fold 10, EIK (internal)", stage: internal}
+  ptbxl_f10_inhouse: {label: "PTB-XL fold 10, in-house (internal)", stage: internal}
+  genecg_f10:        {label: "GenECG images of PTB-XL fold 10 (internal)", stage: internal}
+  chapman:           {label: "Chapman-Shaoxing (external)",  stage: external}
+
+# E05: image_id or record_id of the 2 non-evaluable benchmark cases (TBD)
+benchmark_exclude: []
+
+# E01: record identifiers that must not appear in two evaluation sets.
+# Strategy for overlaps found between test sets: drop them from the set listed here.
+overlap_drop_from: [ptbxl_f10_eik, ptbxl_f10_inhouse]
+
+# E08: column names in the PTB-XL+ feature file (check features/feature_description.csv)
+ptbxl_plus_columns:
+  record_id: ecg_id          # TBD: exact header of the PTB-XL identifier column
+  hr: HR__Global             # TBD
+  pr: PR_Int_Global          # TBD
+  qrs: QRS_Dur_Global        # TBD
+  qt: QT_Int_Global          # TBD
+  qtc: QT_IntBazett_Global   # TBD
+  axis: QRS_Axis             # TBD
+  p_amp_ii: P_Amp_II         # TBD (used for P-wave presence, |amp| > 0.05 mV)
+  st_cols: []                # TBD: list of per-lead ST amplitude columns (mV)
+
+# E07: signal baseline
+signal_baseline:
+  fs: 100
+  seconds: 10
+  epochs: 50
+  batch_size: 128
+  lr: 0.001
+  device: auto
+
+# E06: controlled ablation (ConvNeXt-T). Match these to the final model's settings.
+ablation:
+  backbone: convnext_tiny
+  pretrained: true
+  img_size: 512              # TBD: final model's input resolution
+  epochs: 30                 # TBD
+  batch_size: 32             # TBD
+  lr: 0.0001                 # TBD
+  weight_decay: 0.05         # TBD
+  missing_labels: mask       # mask | negative  (TBD: what the final model did)
+  asl: {gamma_pos: 0.0, gamma_neg: 4.0, clip: 0.05}   # TBD
+  num_workers: 4
+  seed: 2026
+  device: auto

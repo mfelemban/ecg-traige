@@ -1,0 +1,7 @@
+# Ablation (ii): all four sources but NO renderer diversity: one clean GenECG style (A), the single fixed
+# in-house style (F) for the other sources, and no train-time renderer augmentation.
+experiment:
+  sources: [genecg, ptbxl, code15, cinc2020]
+  variants: {genecg: [A], ptbxl: [F], code15: [F], cinc2020: [F]}
+  val_variants: {genecg: [A], ptbxl: [F], code15: [F], cinc2020: [F]}
+  renderer_augmentation: false

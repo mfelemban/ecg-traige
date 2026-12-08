@@ -1,0 +1,7 @@
+# Final model WITHOUT GenECG: three sources (PTB-XL, CODE-15%, CinC 2020), in-house random styles (R) and
+# train-time renderer augmentation.
+experiment:
+  sources: [ptbxl, code15, cinc2020]
+  variants: {ptbxl: [R], code15: [R], cinc2020: [R]}
+  val_variants: {ptbxl: [R], code15: [R], cinc2020: [R]}
+  renderer_augmentation: true

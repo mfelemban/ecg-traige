@@ -1,0 +1,7 @@
+# Ablation (i) WITHOUT GenECG: single source (PTB-XL in-house random styles), same backbone/resolution/schedule,
+# with train-time augmentation. Replaces genecg_only.
+experiment:
+  sources: [ptbxl]
+  variants: {ptbxl: [R]}
+  val_variants: {ptbxl: [R]}
+  renderer_augmentation: true

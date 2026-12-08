@@ -1,0 +1,6 @@
+# Ablation (i): single source (GenECG A+B), same backbone/resolution/schedule, with train-time augmentation.
+experiment:
+  sources: [genecg]
+  variants: {genecg: [A, B]}
+  val_variants: {genecg: [A, B]}
+  renderer_augmentation: true

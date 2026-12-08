@@ -1,0 +1,8 @@
+source,source_label,scp_code
+code15,1dAVb,1AVB
+code15,RBBB,CRBBB
+code15,LBBB,CLBBB
+code15,SB,SBRAD
+code15,AF,AFIB
+code15,ST,STACH
+# TBD: add cinc2020 rows (SNOMED-CT code -> SCP) and chapman rows (label -> SCP) used in training/evaluation

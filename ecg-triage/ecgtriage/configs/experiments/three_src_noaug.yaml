@@ -1,0 +1,7 @@
+# Ablation (ii) WITHOUT GenECG: the three sources but NO renderer diversity: the single fixed in-house style (F)
+# and no train-time renderer augmentation. Replaces four_src_noaug.
+experiment:
+  sources: [ptbxl, code15, cinc2020]
+  variants: {ptbxl: [F], code15: [F], cinc2020: [F]}
+  val_variants: {ptbxl: [F], code15: [F], cinc2020: [F]}
+  renderer_augmentation: false
