@@ -1,0 +1,182 @@
+[
+  {
+    "parameter": "agree_boost",
+    "factor": 0.8,
+    "value": 0.9199999999999999,
+    "microF1_report": 0.6540284360189573,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "agree_boost",
+    "factor": 0.9,
+    "value": 1.035,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "agree_boost",
+    "factor": 1.0,
+    "value": 1.15,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "agree_boost",
+    "factor": 1.1,
+    "value": 1.265,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "agree_boost",
+    "factor": 1.2,
+    "value": 1.38,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "suppress",
+    "factor": 0.8,
+    "value": 0.24,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "suppress",
+    "factor": 0.9,
+    "value": 0.27,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "suppress",
+    "factor": 1.0,
+    "value": 0.3,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "suppress",
+    "factor": 1.1,
+    "value": 0.33,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "suppress",
+    "factor": 1.2,
+    "value": 0.36,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "override",
+    "factor": 0.8,
+    "value": 0.68,
+    "microF1_report": 0.6634615384615384,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "override",
+    "factor": 0.9,
+    "value": 0.765,
+    "microF1_report": 0.6571428571428571,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "override",
+    "factor": 1.0,
+    "value": 0.85,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "override",
+    "factor": 1.1,
+    "value": 0.935,
+    "microF1_report": 0.646875,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "override",
+    "factor": 1.2,
+    "value": 1.02,
+    "microF1_report": 0.641860465116279,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "block",
+    "factor": 0.8,
+    "value": 0.064,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "block",
+    "factor": 0.9,
+    "value": 0.07200000000000001,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "block",
+    "factor": 1.0,
+    "value": 0.08,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "block",
+    "factor": 1.1,
+    "value": 0.08800000000000001,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  },
+  {
+    "parameter": "block",
+    "factor": 1.2,
+    "value": 0.096,
+    "microF1_report": 0.6529968454258676,
+    "recall_report": 0.7695167286245354,
+    "microF1_safety": 0.5506172839506174,
+    "recall_safety": 0.828996282527881
+  }
+]

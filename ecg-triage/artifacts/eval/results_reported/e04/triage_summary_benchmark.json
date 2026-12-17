@@ -1,0 +1,79 @@
+{
+  "prediction_source": "full pipeline",
+  "sets": {
+    "benchmark35": {
+      "n_images": 35,
+      "confusion_rows_ref_cols_pred": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          12
+        ]
+      ],
+      "order": [
+        "CRITICAL",
+        "URGENT",
+        "ROUTINE"
+      ],
+      "critical_sensitivity": 1.0,
+      "under_triage": 0.0,
+      "critical_under_triage": 0.0,
+      "over_triage": 0.2,
+      "over_triage_all_ecgs": 0.08571428571428572,
+      "under_triage_all_ecgs": 0.0,
+      "ci": {
+        "critical_sensitivity": [
+          1.0,
+          1.0
+        ],
+        "under_triage": [
+          0.0,
+          0.0
+        ],
+        "critical_under_triage": [
+          0.0,
+          0.0
+        ],
+        "over_triage": [
+          0.0,
+          0.4375
+        ],
+        "over_triage_all_ecgs": [
+          0.0,
+          0.2
+        ],
+        "under_triage_all_ecgs": [
+          0.0,
+          0.0
+        ]
+      },
+      "per_tier": {
+        "ROUTINE": {
+          "n_ref": 15,
+          "recall": 0.8,
+          "precision": 1.0
+        },
+        "URGENT": {
+          "n_ref": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "CRITICAL": {
+          "n_ref": 20,
+          "recall": 1.0,
+          "precision": 0.9523809523809523
+        }
+      }
+    }
+  }
+}

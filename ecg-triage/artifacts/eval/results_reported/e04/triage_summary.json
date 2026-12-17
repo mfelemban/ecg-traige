@@ -1,0 +1,375 @@
+{
+  "prediction_source": "full pipeline",
+  "sets": {
+    "ptbxl_f10_inhouse": {
+      "n_images": 2163,
+      "confusion_rows_ref_cols_pred": [
+        [
+          532,
+          33,
+          37
+        ],
+        [
+          124,
+          106,
+          12
+        ],
+        [
+          421,
+          260,
+          638
+        ]
+      ],
+      "order": [
+        "CRITICAL",
+        "URGENT",
+        "ROUTINE"
+      ],
+      "critical_sensitivity": 0.8837209302325582,
+      "under_triage": 0.0971563981042654,
+      "critical_under_triage": 0.11627906976744186,
+      "over_triage": 0.515695067264574,
+      "over_triage_all_ecgs": 0.37216828478964403,
+      "under_triage_all_ecgs": 0.03791030975496995,
+      "ci": {
+        "critical_sensitivity": [
+          0.8566711248103075,
+          0.9098375137577478
+        ],
+        "under_triage": [
+          0.07692307692307693,
+          0.11927415310024869
+        ],
+        "critical_under_triage": [
+          0.09016248624225222,
+          0.14332887518969253
+        ],
+        "over_triage": [
+          0.49062233328065735,
+          0.5400737249924987
+        ],
+        "over_triage_all_ecgs": [
+          0.3522884882108183,
+          0.3920596393897364
+        ],
+        "under_triage_all_ecgs": [
+          0.03005085529357374,
+          0.04669440591770689
+        ]
+      },
+      "per_tier": {
+        "ROUTINE": {
+          "n_ref": 1319,
+          "recall": 0.4836997725549659,
+          "precision": 0.9286754002911208
+        },
+        "URGENT": {
+          "n_ref": 242,
+          "recall": 0.4380165289256198,
+          "precision": 0.2656641604010025
+        },
+        "CRITICAL": {
+          "n_ref": 602,
+          "recall": 0.8837209302325582,
+          "precision": 0.49396471680594245
+        }
+      }
+    },
+    "ptbxl_f10_eik": {
+      "n_images": 2163,
+      "confusion_rows_ref_cols_pred": [
+        [
+          526,
+          52,
+          24
+        ],
+        [
+          156,
+          81,
+          5
+        ],
+        [
+          440,
+          391,
+          488
+        ]
+      ],
+      "order": [
+        "CRITICAL",
+        "URGENT",
+        "ROUTINE"
+      ],
+      "critical_sensitivity": 0.8737541528239202,
+      "under_triage": 0.09597156398104266,
+      "critical_under_triage": 0.12624584717607973,
+      "over_triage": 0.6322869955156951,
+      "over_triage_all_ecgs": 0.4563106796116505,
+      "under_triage_all_ecgs": 0.03744798890429958,
+      "ci": {
+        "critical_sensitivity": [
+          0.8466981256949224,
+          0.8988429066787276
+        ],
+        "under_triage": [
+          0.07728880250176132,
+          0.1161494042935821
+        ],
+        "critical_under_triage": [
+          0.10115709332127243,
+          0.15330187430507755
+        ],
+        "over_triage": [
+          0.60869425055364,
+          0.6553952947770563
+        ],
+        "over_triage_all_ecgs": [
+          0.4345700416088766,
+          0.47665279704114655
+        ],
+        "under_triage_all_ecgs": [
+          0.029588534442903373,
+          0.04623208506703652
+        ]
+      },
+      "per_tier": {
+        "ROUTINE": {
+          "n_ref": 1319,
+          "recall": 0.36997725549658833,
+          "precision": 0.9439071566731141
+        },
+        "URGENT": {
+          "n_ref": 242,
+          "recall": 0.3347107438016529,
+          "precision": 0.15458015267175573
+        },
+        "CRITICAL": {
+          "n_ref": 602,
+          "recall": 0.8737541528239202,
+          "precision": 0.46880570409982175
+        }
+      }
+    },
+    "code15_test": {
+      "n_images": 500,
+      "confusion_rows_ref_cols_pred": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          6,
+          0
+        ],
+        [
+          347,
+          100,
+          35
+        ]
+      ],
+      "order": [
+        "CRITICAL",
+        "URGENT",
+        "ROUTINE"
+      ],
+      "critical_sensitivity": NaN,
+      "under_triage": 0.0,
+      "critical_under_triage": NaN,
+      "over_triage": 0.918,
+      "over_triage_all_ecgs": 0.918,
+      "under_triage_all_ecgs": 0.0,
+      "ci": {
+        "critical_sensitivity": [
+          NaN,
+          NaN
+        ],
+        "under_triage": [
+          0.0,
+          0.0
+        ],
+        "critical_under_triage": [
+          NaN,
+          NaN
+        ],
+        "over_triage": [
+          0.892,
+          0.9400499999999999
+        ],
+        "over_triage_all_ecgs": [
+          0.892,
+          0.9400499999999999
+        ],
+        "under_triage_all_ecgs": [
+          0.0,
+          0.0
+        ]
+      },
+      "per_tier": {
+        "ROUTINE": {
+          "n_ref": 482,
+          "recall": 0.07261410788381743,
+          "precision": 1.0
+        },
+        "URGENT": {
+          "n_ref": 18,
+          "recall": 0.3333333333333333,
+          "precision": 0.05660377358490566
+        },
+        "CRITICAL": {
+          "n_ref": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      }
+    },
+    "chapman": {
+      "n_images": 500,
+      "confusion_rows_ref_cols_pred": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          70,
+          39,
+          0
+        ],
+        [
+          202,
+          114,
+          75
+        ]
+      ],
+      "order": [
+        "CRITICAL",
+        "URGENT",
+        "ROUTINE"
+      ],
+      "critical_sensitivity": NaN,
+      "under_triage": 0.0,
+      "critical_under_triage": NaN,
+      "over_triage": 0.772,
+      "over_triage_all_ecgs": 0.772,
+      "under_triage_all_ecgs": 0.0,
+      "ci": {
+        "critical_sensitivity": [
+          NaN,
+          NaN
+        ],
+        "under_triage": [
+          0.0,
+          0.0
+        ],
+        "critical_under_triage": [
+          NaN,
+          NaN
+        ],
+        "over_triage": [
+          0.736,
+          0.81
+        ],
+        "over_triage_all_ecgs": [
+          0.736,
+          0.81
+        ],
+        "under_triage_all_ecgs": [
+          0.0,
+          0.0
+        ]
+      },
+      "per_tier": {
+        "ROUTINE": {
+          "n_ref": 391,
+          "recall": 0.1918158567774936,
+          "precision": 1.0
+        },
+        "URGENT": {
+          "n_ref": 109,
+          "recall": 0.3577981651376147,
+          "precision": 0.2549019607843137
+        },
+        "CRITICAL": {
+          "n_ref": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      }
+    },
+    "benchmark35": {
+      "n_images": 35,
+      "confusion_rows_ref_cols_pred": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          12
+        ]
+      ],
+      "order": [
+        "CRITICAL",
+        "URGENT",
+        "ROUTINE"
+      ],
+      "critical_sensitivity": 1.0,
+      "under_triage": 0.0,
+      "critical_under_triage": 0.0,
+      "over_triage": 0.2,
+      "over_triage_all_ecgs": 0.08571428571428572,
+      "under_triage_all_ecgs": 0.0,
+      "ci": {
+        "critical_sensitivity": [
+          1.0,
+          1.0
+        ],
+        "under_triage": [
+          0.0,
+          0.0
+        ],
+        "critical_under_triage": [
+          0.0,
+          0.0
+        ],
+        "over_triage": [
+          0.0,
+          0.4375
+        ],
+        "over_triage_all_ecgs": [
+          0.0,
+          0.2
+        ],
+        "under_triage_all_ecgs": [
+          0.0,
+          0.0
+        ]
+      },
+      "per_tier": {
+        "ROUTINE": {
+          "n_ref": 15,
+          "recall": 0.8,
+          "precision": 1.0
+        },
+        "URGENT": {
+          "n_ref": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "CRITICAL": {
+          "n_ref": 20,
+          "recall": 1.0,
+          "precision": 0.9523809523809523
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "set": "benchmark35",
+  "score_source": "full pipeline (fused scores)",
+  "n_cases": 35,
+  "n_evaluable": 35,
+  "operating_points": {
+    "safety": {
+      "threshold": 0.3,
+      "micro_precision": 0.36492890995260663,
+      "micro_recall": 0.6814159292035398,
+      "micro_f1": 0.4753086419753087,
+      "total_tp": 77,
+      "total_fp": 134,
+      "fp_per_case": 3.8285714285714287,
+      "fully_correct": 1,
+      "partially_correct": 34
+    },
+    "report": {
+      "threshold": 0.6,
+      "micro_precision": 0.49230769230769234,
+      "micro_recall": 0.5663716814159292,
+      "micro_f1": 0.5267489711934157,
+      "total_tp": 64,
+      "total_fp": 66,
+      "fp_per_case": 1.8857142857142857,
+      "fully_correct": 1,
+      "partially_correct": 33
+    }
+  }
+}

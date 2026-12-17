@@ -1,0 +1,11 @@
+{
+  "model": "convnext_random_head",
+  "set": "ptbxl_f10_inhouse",
+  "macro_auroc": 0.5027476028603195,
+  "ci95": [
+    0.48243121426907426,
+    0.5166196270115605
+  ],
+  "perm_p_two_sided": 0.8081918081918081,
+  "n_perm": 1000
+}

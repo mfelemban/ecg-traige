@@ -1,0 +1,248 @@
+{
+  "ptbxl_f10_inhouse": {
+    "n_images": 2055,
+    "shared_codes": [
+      "SR",
+      "NORM",
+      "ABQRS",
+      "IMI",
+      "ASMI",
+      "LVH",
+      "NDT",
+      "LAFB",
+      "AFIB",
+      "ISC_",
+      "PVC",
+      "IRBBB",
+      "STD_",
+      "VCLVH",
+      "STACH",
+      "1AVB",
+      "IVCD",
+      "SARRH",
+      "NST_",
+      "ISCAL",
+      "SBRAD",
+      "QWAVE",
+      "CRBBB",
+      "CLBBB",
+      "ILMI",
+      "LOWT",
+      "LAO/LAE",
+      "NT_",
+      "PAC",
+      "AMI",
+      "LPR",
+      "PACE",
+      "INVT",
+      "ALMI",
+      "ISCIN",
+      "INJAS",
+      "LMI",
+      "LVOLT",
+      "DIG",
+      "ISCIL",
+      "LPFB",
+      "ISCAS",
+      "SVARR",
+      "INJAL",
+      "ISCLA",
+      "RVH",
+      "LNGQT",
+      "ANEUR",
+      "RAO/RAE",
+      "EL",
+      "BIGU",
+      "WPW",
+      "3AVB",
+      "2AVB",
+      "AFLT",
+      "STE_"
+    ],
+    "signal_original": {
+      "macro_auroc": 0.9247079313668155,
+      "ci": [
+        0.915139120450605,
+        0.9316815750190685
+      ]
+    },
+    "signal_reconstructed": {
+      "macro_auroc": 0.7291364740331605,
+      "ci": [
+        0.7146684904969228,
+        0.7485504571473324
+      ]
+    },
+    "image_cnn": {
+      "macro_auroc": 0.9232105903766646,
+      "ci": [
+        0.9145973914026353,
+        0.9363617116763915
+      ]
+    }
+  },
+  "ptbxl_f10_eik": {
+    "n_images": 2070,
+    "shared_codes": [
+      "SR",
+      "NORM",
+      "ABQRS",
+      "IMI",
+      "ASMI",
+      "LVH",
+      "NDT",
+      "LAFB",
+      "AFIB",
+      "ISC_",
+      "PVC",
+      "IRBBB",
+      "STD_",
+      "VCLVH",
+      "STACH",
+      "1AVB",
+      "IVCD",
+      "SARRH",
+      "NST_",
+      "ISCAL",
+      "SBRAD",
+      "QWAVE",
+      "CRBBB",
+      "CLBBB",
+      "ILMI",
+      "LOWT",
+      "LAO/LAE",
+      "NT_",
+      "PAC",
+      "AMI",
+      "LPR",
+      "PACE",
+      "INVT",
+      "ALMI",
+      "ISCIN",
+      "INJAS",
+      "LMI",
+      "LVOLT",
+      "DIG",
+      "ISCIL",
+      "LPFB",
+      "ISCAS",
+      "SVARR",
+      "INJAL",
+      "ISCLA",
+      "RVH",
+      "LNGQT",
+      "ANEUR",
+      "RAO/RAE",
+      "EL",
+      "BIGU",
+      "WPW",
+      "3AVB",
+      "2AVB",
+      "AFLT",
+      "STE_"
+    ],
+    "signal_original": {
+      "macro_auroc": 0.9254462145328782,
+      "ci": [
+        0.9169925003802017,
+        0.9326000225873491
+      ]
+    },
+    "signal_reconstructed": {
+      "macro_auroc": 0.5018618349810451,
+      "ci": [
+        0.48628290204946445,
+        0.5207201207065594
+      ]
+    },
+    "image_cnn": {
+      "macro_auroc": 0.868946771055828,
+      "ci": [
+        0.8559808153968096,
+        0.8806965687805032
+      ]
+    }
+  },
+  "benchmark35": {
+    "n_images": 31,
+    "shared_codes": [
+      "SR",
+      "NORM",
+      "ABQRS",
+      "IMI",
+      "ASMI",
+      "LVH",
+      "NDT",
+      "LAFB",
+      "AFIB",
+      "ISC_",
+      "PVC",
+      "IRBBB",
+      "STD_",
+      "VCLVH",
+      "STACH",
+      "1AVB",
+      "IVCD",
+      "SARRH",
+      "NST_",
+      "ISCAL",
+      "SBRAD",
+      "QWAVE",
+      "CRBBB",
+      "CLBBB",
+      "ILMI",
+      "LOWT",
+      "LAO/LAE",
+      "NT_",
+      "PAC",
+      "AMI",
+      "LPR",
+      "PACE",
+      "INVT",
+      "ALMI",
+      "ISCIN",
+      "INJAS",
+      "LMI",
+      "LVOLT",
+      "DIG",
+      "ISCIL",
+      "LPFB",
+      "ISCAS",
+      "SVARR",
+      "INJAL",
+      "ISCLA",
+      "RVH",
+      "LNGQT",
+      "ANEUR",
+      "RAO/RAE",
+      "EL",
+      "BIGU",
+      "WPW",
+      "3AVB",
+      "2AVB",
+      "AFLT",
+      "STE_"
+    ],
+    "signal_original": {
+      "macro_auroc": 0.8983498990518696,
+      "ci": [
+        0.8443346756617517,
+        0.9616876124791053
+      ]
+    },
+    "signal_reconstructed": {
+      "macro_auroc": 0.7141860029452393,
+      "ci": [
+        0.6481520159732723,
+        0.8152586798962755
+      ]
+    },
+    "image_cnn": {
+      "macro_auroc": 0.9005408995310473,
+      "ci": [
+        0.8612881259223373,
+        0.9481089750766474
+      ]
+    }
+  }
+}

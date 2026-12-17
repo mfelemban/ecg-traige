@@ -1,0 +1,13 @@
+{
+  "model": "convnext_3src_noaug",
+  "fitted_on": "val",
+  "n_val_images": 8452,
+  "temperature": 0.3846659117455625,
+  "val_bce_before": 0.23963094596963475,
+  "val_bce_after": 0.14930815883407558,
+  "val_ece_before": 0.16480768745764005,
+  "val_ece_after": 0.05406957426519734,
+  "val_brier_before": 0.05840703507729969,
+  "val_brier_after": 0.03626500906258527,
+  "thresholds": null
+}

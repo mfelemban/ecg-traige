@@ -1,0 +1,11 @@
+source,split,patients,records,images
+chapman,test,500,500,500
+cinc2020,train,19627,19627,39254
+cinc2020,val,1043,1043,2086
+code15,test,484,500,500
+code15,train,18545,20000,40000
+code15,val,937,1000,2000
+ptbxl,dev,100,100,100
+ptbxl,test,1904,2198,4431
+ptbxl,train,15023,17418,34836
+ptbxl,val,1942,2183,4366

@@ -1,0 +1,139 @@
+{
+  "model": "convnext_ptbxl_aug",
+  "threshold": "report",
+  "temperature": 0.39267065530981715,
+  "sets": {
+    "ptbxl_f10_inhouse": {
+      "n_images": 2163,
+      "n_evaluable_codes": 56,
+      "macro_auroc": 0.9207989760181798,
+      "macro_auprc": 0.419250366704318,
+      "macro_precision": 0.39285895736253534,
+      "macro_recall": 0.4309566474531647,
+      "macro_f1": 0.3869513708944326,
+      "micro_precision": 0.623019634394042,
+      "micro_recall": 0.7758853288364249,
+      "micro_f1": 0.6911002628614344,
+      "total_tp": 4601,
+      "total_fp": 2784,
+      "total_fn": 1329,
+      "macro_auroc_ci": [
+        0.9125166545297673,
+        0.9312796130737251
+      ],
+      "bootstrap_valid_replicates": 1000,
+      "n_records": 2163,
+      "stage": "internal"
+    },
+    "ptbxl_f10_eik": {
+      "n_images": 2163,
+      "n_evaluable_codes": 56,
+      "macro_auroc": 0.8775009661711131,
+      "macro_auprc": 0.33771199041398237,
+      "macro_precision": 0.3276673692497201,
+      "macro_recall": 0.3375355690559568,
+      "macro_f1": 0.2935870650367192,
+      "micro_precision": 0.5005917159763313,
+      "micro_recall": 0.6419898819561551,
+      "micro_f1": 0.5625415589213151,
+      "total_tp": 3807,
+      "total_fp": 3798,
+      "total_fn": 2123,
+      "macro_auroc_ci": [
+        0.8652102180638798,
+        0.892364180787135
+      ],
+      "bootstrap_valid_replicates": 1000,
+      "n_records": 2163,
+      "stage": "internal"
+    },
+    "code15_test": {
+      "n_images": 500,
+      "n_evaluable_codes": 6,
+      "macro_auroc": 0.9698606938258156,
+      "macro_auprc": 0.620979540652922,
+      "macro_precision": 0.4579710144927536,
+      "macro_recall": 0.7932359307359307,
+      "macro_f1": 0.5547223951298653,
+      "micro_precision": 0.41509433962264153,
+      "micro_recall": 0.8,
+      "micro_f1": 0.546583850931677,
+      "total_tp": 44,
+      "total_fp": 62,
+      "total_fn": 11,
+      "macro_auroc_ci": [
+        0.9448529158986714,
+        0.9872330112506806
+      ],
+      "bootstrap_valid_replicates": 1000,
+      "n_records": 500,
+      "stage": "internal"
+    },
+    "chapman": {
+      "n_images": 500,
+      "n_evaluable_codes": 22,
+      "macro_auroc": 0.8980709654534412,
+      "macro_auprc": 0.47264340148991746,
+      "macro_precision": 0.38154398612711515,
+      "macro_recall": 0.4999055568416458,
+      "macro_f1": 0.3693354076776464,
+      "micro_precision": 0.38151875571820676,
+      "micro_recall": 0.5238693467336684,
+      "micro_f1": 0.4415034409740604,
+      "total_tp": 417,
+      "total_fp": 676,
+      "total_fn": 379,
+      "macro_auroc_ci": [
+        0.8784101559873654,
+        0.9139121661372859
+      ],
+      "bootstrap_valid_replicates": 1000,
+      "n_records": 500,
+      "stage": "external"
+    },
+    "benchmark35": {
+      "n_images": 35,
+      "n_evaluable_codes": 35,
+      "macro_auroc": 0.920643333903623,
+      "macro_auprc": 0.5934437568798409,
+      "macro_precision": 0.3230027395573615,
+      "macro_recall": 0.4683673469387755,
+      "macro_f1": 0.3454542625130861,
+      "micro_precision": 0.6141732283464567,
+      "micro_recall": 0.6902654867256637,
+      "micro_f1": 0.65,
+      "total_tp": 78,
+      "total_fp": 49,
+      "total_fn": 35,
+      "macro_auroc_ci": [
+        0.8846739862609223,
+        0.9551746101456561
+      ],
+      "bootstrap_valid_replicates": 1000,
+      "n_records": 35,
+      "stage": "internal",
+      "by_variant": {
+        "T": {
+          "n_images": 35,
+          "n_evaluable_codes": 35,
+          "macro_auroc": 0.920643333903623,
+          "macro_auprc": 0.5934437568798409,
+          "macro_precision": 0.3230027395573615,
+          "macro_recall": 0.4683673469387755,
+          "macro_f1": 0.3454542625130861,
+          "micro_precision": 0.6141732283464567,
+          "micro_recall": 0.6902654867256637,
+          "micro_f1": 0.65,
+          "total_tp": 78,
+          "total_fp": 49,
+          "total_fn": 35,
+          "macro_auroc_ci": [
+            0.8846739862609223,
+            0.9551746101456561
+          ],
+          "bootstrap_valid_replicates": 1000
+        }
+      }
+    }
+  }
+}

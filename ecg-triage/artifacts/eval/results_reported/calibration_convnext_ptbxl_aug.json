@@ -1,0 +1,13 @@
+{
+  "model": "convnext_ptbxl_aug",
+  "fitted_on": "val",
+  "n_val_images": 8452,
+  "temperature": 0.39267065530981715,
+  "val_bce_before": 0.279540525912202,
+  "val_bce_after": 0.18215817391894434,
+  "val_ece_before": 0.1932028390647957,
+  "val_ece_after": 0.06885004154558703,
+  "val_brier_before": 0.06942612485018278,
+  "val_brier_after": 0.04109183646445065,
+  "thresholds": null
+}

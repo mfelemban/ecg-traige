@@ -1,0 +1,9 @@
+{
+  "n_records": 500,
+  "n_lead_beats": 58764,
+  "baseline_abs_diff_mV_median": 0.02387339105778867,
+  "baseline_abs_diff_mV_p90": 0.06783704183256171,
+  "share_abs_diff_ge_0.05mV": 0.18698522905180043,
+  "share_st_class_flipped": 0.17403512354502756,
+  "share_st_class_flipped_hr_gt_100": 0.3345771144278607
+}

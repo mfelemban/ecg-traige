@@ -1,0 +1,148 @@
+benchmark:
+  n_benign: 15
+  n_critical: 20
+  require_validated_by_human: true
+development:
+  n_records: 100
+eval:
+  ablation_models:
+  - convnext_ptbxl_aug
+  - convnext_3src_noaug
+  drop_sets:
+  - genecg_test
+  final_model: convnext_3src_aug
+  measurement_set: ptbxl_f10_inhouse
+experiment:
+  renderer_augmentation: true
+  sources:
+  - ptbxl
+  val_variants:
+    ptbxl:
+    - R
+  variants:
+    ptbxl:
+    - R
+fusion:
+  agree_boost: 1.15
+  block: 0.08
+  fire: 0.5
+  override: 0.85
+  suppress: 0.3
+inference:
+  mc_passes: 20
+labels:
+  include_always:
+  - 3AVB
+  - 2AVB
+  - WPW
+  - PACE
+  - AFLT
+  - STE_
+  - LNGQT
+  n_codes: 52
+model:
+  backbone: convnext_tiny
+  drop_rate: 0.2
+  img_h: 576
+  img_w: 768
+  pretrained: true
+narrative:
+  llm: false
+  model: llama3.1:8b
+  ollama_url: http://localhost:11434
+  rag_k: 2
+override_codes:
+- PACE
+- WPW
+- BIFASC
+- CLBBB
+- CRBBB
+- IRBBB
+- LAFB
+- LNGQT
+- 3AVB
+- 2AVB
+- STACH
+raw:
+  chapman: raw/chapman
+  cinc2020: raw/cinc2020
+  code15: raw/code15
+  eik_repo: raw/ecg-image-kit
+  genecg: raw/genecg
+  ptbxl: raw/ptb-xl
+  ptbxl_plus: raw/ptb-xl-plus
+render:
+  eik:
+    args: --store_config 1 --random_grid_color --random_resolution --calibration_pulse
+      1 -rot 3 --wrinkles --augment
+    python: python
+  px_per_mm: 5.0
+  render_fixed_style_too: true
+  train_styles_per_record: 1
+  use_genecg: false
+  workers: 16
+root: <ROOT>   (machine-specific; set in configs/release.yaml)
+seed: 2026
+splits:
+  chapman:
+    n_test: 500
+  cinc2020:
+    subsets:
+    - cpsc_2018
+    - cpsc_2018_extra
+    - st_petersburg_incart
+    - georgia
+    val_fraction: 0.05
+  code15:
+    n_test: 500
+    n_train: 20000
+    n_val: 1000
+    parts:
+    - 0
+    - 1
+    - 2
+    - 3
+  ptbxl:
+    test_folds:
+    - 10
+    train_folds:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    val_folds:
+    - 9
+thresholds:
+  report: 0.6
+  safety: 0.3
+train:
+  amp: true
+  asl:
+    clip: 0.05
+    gamma_neg: 4.0
+    gamma_pos: 0.0
+  batch_size: 32
+  early_stop_patience: 4
+  epochs: 15
+  lr: 0.0002
+  missing_labels: mask
+  num_workers: 8
+  renderer_augmentation: true
+  source_weights:
+    cinc2020: 1.0
+    code15: 1.0
+    genecg: 1.0
+    ptbxl: 1.0
+  warmup_epochs: 1
+  weight_decay: 0.05
+work:
+  eval: work/eval
+  images: work/images
+  index: work/index
+  pipeline: work/pipeline
+  runs: work/runs
+  signals: work/signals
