@@ -1,9 +1,8 @@
 # ECG image triage pipeline — code, weights and splits
 
 Code for *An Image-Based Deep Learning Pipeline for Prehospital ECG Triage: A Multi-Source, Renderer-Diverse Approach
-Evaluated on Rendered and Synthetically Degraded Images* ([[journal, year, DOI]]).
+Evaluated on Rendered and Synthetically Degraded Images*
 
-Trained weights, split files and the model outputs behind every table: Zenodo [[DOI]] (the "bundle").
 
 ## Contents
 
@@ -16,23 +15,11 @@ ecgtriage/            pipeline package
   tests/              synthetic end-to-end test (no data needed)
   environment.yml     conda environment; requirements-lock.txt has the exact versions used
 code/                 evaluation suite: e01–e15 (one script per analysis) and make_tables.py
+artifcats/            trained weights, split files and model outputs
 reproduce.sh          one command for all tables (three levels, below)
 compare_results.py    compares a reproduction with the reported results
 ```
 
-Bundle (Zenodo):
-
-```
-weights/runs/final_nogenecg/best.pt    final model (ConvNeXt-T, PTB-XL + CODE-15% + CinC 2020, renderer augmentation)
-weights/runs/ptbxl_only/best.pt        ablation: PTB-XL only
-weights/runs/three_src_noaug/best.pt   ablation: no renderer augmentation
-weights/xresnet1d101.pt                signal-domain baseline (digitize-then-classify)
-index/                                 record list, harmonized labels, 56 codes, 35-case benchmark, development set
-splits/                                record and patient IDs of every split; overlap_report.json (split audit)
-eval/                                  manifest, labels, CNN predictions (logits), pipeline output, rule scores,
-                                       Layer-2 measurements, results_reported/ (all results as in the paper)
-CHECKSUMS.sha256
-```
 
 ## Environment
 
@@ -104,7 +91,3 @@ CC BY 4.0 licences; please cite the original datasets.
 ## Licence and citation
 
 Code: [[MIT / Apache-2.0]]. Weights and bundle: [[CC BY 4.0]]. Please cite the paper and the Zenodo record.
-# ecg-traige
-# ecg-traige
-# ecg-traige
-# ecg-traige

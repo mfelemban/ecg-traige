@@ -91,19 +91,3 @@ LaTeX row snippets are in `results/e0*/…_rows.tex`, and Table S7 is `results/t
 E1 exits with an error if any record or patient of a test set also appears in train/val. In that case, fix the
 splits before going further. It also writes `results/e01/manifest_clean.csv`, which drops the three shared
 PTB-XL records (16260, 16261, 16264) from the fold-10 sets, and all later steps use it.
-
-## 5. Fill the manuscript and build the PDFs
-
-1. Replace each `\TBD{…}` in `../main.tex` with the value from `REPORT.md`, or with the requested fact.
-2. `bash ../build_paper.sh` builds `main.pdf` (changes in blue), `main_clean.pdf` and
-   `supplementary_S1.pdf`, and lists any placeholders that remain.
-3. Update the `[TBD: …]` items in `../Response_to_Reviewers.docx`.
-
-## Notes on the definitions (match Section 3.10 of the paper)
-- **Evaluable code**: at least one positive and one negative annotated case in the set. Codes that are not
-  annotated (empty cells) never count as negatives.
-- **Bootstrap**: resamples ECG **records**, so the GenECG A and B images of one record stay together.
-  Codes without positives are dropped inside every replicate.
-- **Precision** of a code with no predicted positive is 0.
-- **Triage reference tier**: the highest tier among the positive reference codes (`config/triage_map.csv`).
-  In CNN-only mode, the predicted tier uses only the codes the test set annotates (`--all-codes` overrides this).

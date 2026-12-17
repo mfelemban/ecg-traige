@@ -49,7 +49,6 @@ All sets are built by `ecgtriage.data.index` from fixed rules with seed 2026, so
 - ECG-Image-Kit needs its own environment because it requires TensorFlow:
   `conda create -n eik python=3.10 && conda run -n eik pip install -r $ROOT/raw/ecg-image-kit/codes/ecg-image-generator/requirements.txt`,
   then set `render.eik.python` in your config to that interpreter (for example `~/miniconda3/envs/eik/bin/python`).
-- Optional, for the narrative LLM and its latency: [Ollama](https://ollama.com) with `ollama pull llama3.1:8b`, and `narrative.llm: true`.
 
 ## Run
 
