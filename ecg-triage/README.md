@@ -91,7 +91,3 @@ CC BY 4.0 licences; please cite the original datasets.
 ## Licence and citation
 
 Code: [[MIT / Apache-2.0]]. Weights and bundle: [[CC BY 4.0]]. Please cite the paper and the Zenodo record.
-# ecg-traige
-# ecg-traige
-# ecg-traige
-# ecg-traige
